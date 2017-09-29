@@ -7,6 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		B308C602166D5D7C004EDBC4 /* DessinScaleF.png in Resources */ = {isa = PBXBuildFile; fileRef = B308C601166D5D7C004EDBC4 /* DessinScaleF.png */; };
+		B3261FEA16702B97001E6F19 /* RedSheet.png in Resources */ = {isa = PBXBuildFile; fileRef = B3261FE916702B97001E6F19 /* RedSheet.png */; };
+		B3261FED16702CBB001E6F19 /* GreenSheet.png in Resources */ = {isa = PBXBuildFile; fileRef = B3261FEC16702CBB001E6F19 /* GreenSheet.png */; };
+		B3261FF116704B7B001E6F19 /* top_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = B3261FF016704B7B001E6F19 /* top_icon.png */; };
+		B33879EB166D3D0B000BA69C /* MainStoryboard_iPhone_568h.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B33879EA166D3D0B000BA69C /* MainStoryboard_iPhone_568h.storyboard */; };
 		B3AD3B011668AC8B0064AF0D /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3AD3B001668AC8B0064AF0D /* UIKit.framework */; };
 		B3AD3B031668AC8B0064AF0D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3AD3B021668AC8B0064AF0D /* Foundation.framework */; };
 		B3AD3B051668AC8B0064AF0D /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3AD3B041668AC8B0064AF0D /* CoreGraphics.framework */; };
@@ -17,11 +22,32 @@
 		B3AD3B151668AC8B0064AF0D /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = B3AD3B141668AC8B0064AF0D /* Default@2x.png */; };
 		B3AD3B171668AC8B0064AF0D /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = B3AD3B161668AC8B0064AF0D /* Default-568h@2x.png */; };
 		B3AD3B1A1668AC8B0064AF0D /* MainStoryboard_iPhone.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B3AD3B181668AC8B0064AF0D /* MainStoryboard_iPhone.storyboard */; };
-		B3AD3B1D1668AC8B0064AF0D /* MainStoryboard_iPad.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B3AD3B1B1668AC8B0064AF0D /* MainStoryboard_iPad.storyboard */; };
-		B3AD3B201668AC8B0064AF0D /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = B3AD3B1F1668AC8B0064AF0D /* ViewController.m */; };
+		B3F1E9581668DB5300BEFFE8 /* IntroViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = B3F1E9571668DB5300BEFFE8 /* IntroViewController.m */; };
+		B3F1E95E1669203E00BEFFE8 /* SkeSkeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = B3F1E95D1669203E00BEFFE8 /* SkeSkeViewController.m */; };
+		B3F1E96016694C2200BEFFE8 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3F1E95F16694C2200BEFFE8 /* AVFoundation.framework */; };
+		B3F1E96216694C2C00BEFFE8 /* CoreVideo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3F1E96116694C2C00BEFFE8 /* CoreVideo.framework */; };
+		B3F1E96416694C3600BEFFE8 /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3F1E96316694C3600BEFFE8 /* CoreMedia.framework */; };
+		B3F1E96A16695BEF00BEFFE8 /* iAd.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3F1E96916695BEF00BEFFE8 /* iAd.framework */; };
+		B3F1E98116697A2500BEFFE8 /* Icon-72.png in Resources */ = {isa = PBXBuildFile; fileRef = B3F1E98016697A2500BEFFE8 /* Icon-72.png */; };
+		B3F1E98316697A2D00BEFFE8 /* Icon-72@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = B3F1E98216697A2D00BEFFE8 /* Icon-72@2x.png */; };
+		B3F1E98516697A7A00BEFFE8 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = B3F1E98416697A7A00BEFFE8 /* Icon.png */; };
+		B3F1E98716697A7C00BEFFE8 /* Icon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = B3F1E98616697A7C00BEFFE8 /* Icon@2x.png */; };
+		B3F1E98A16697B5B00BEFFE8 /* iTunesArtwork in Resources */ = {isa = PBXBuildFile; fileRef = B3F1E98816697B5B00BEFFE8 /* iTunesArtwork */; };
+		B3F1E98B16697B5B00BEFFE8 /* iTunesArtwork@2x in Resources */ = {isa = PBXBuildFile; fileRef = B3F1E98916697B5B00BEFFE8 /* iTunesArtwork@2x */; };
+		B3F1E98E16697B6900BEFFE8 /* Icon-Small-50@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = B3F1E98C16697B6900BEFFE8 /* Icon-Small-50@2x.png */; };
+		B3F1E98F16697B6900BEFFE8 /* Icon-Small.png in Resources */ = {isa = PBXBuildFile; fileRef = B3F1E98D16697B6900BEFFE8 /* Icon-Small.png */; };
+		B3F1E99216697BB100BEFFE8 /* Icon-Small-50.png in Resources */ = {isa = PBXBuildFile; fileRef = B3F1E99016697BB100BEFFE8 /* Icon-Small-50.png */; };
+		B3F1E99316697BB100BEFFE8 /* Icon-Small@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = B3F1E99116697BB100BEFFE8 /* Icon-Small@2x.png */; };
+		B3F1E99B166CBA3B00BEFFE8 /* ExtraViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = B3F1E99A166CBA3B00BEFFE8 /* ExtraViewController.m */; };
+		B3F1E9A0166D010000BEFFE8 /* DessinScaleB.png in Resources */ = {isa = PBXBuildFile; fileRef = B3F1E99F166D010000BEFFE8 /* DessinScaleB.png */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		B308C601166D5D7C004EDBC4 /* DessinScaleF.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DessinScaleF.png; sourceTree = "<group>"; };
+		B3261FE916702B97001E6F19 /* RedSheet.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = RedSheet.png; sourceTree = "<group>"; };
+		B3261FEC16702CBB001E6F19 /* GreenSheet.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = GreenSheet.png; sourceTree = "<group>"; };
+		B3261FF016704B7B001E6F19 /* top_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = top_icon.png; sourceTree = "<group>"; };
+		B33879EA166D3D0B000BA69C /* MainStoryboard_iPhone_568h.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = MainStoryboard_iPhone_568h.storyboard; sourceTree = "<group>"; };
 		B3AD3AFC1668AC8B0064AF0D /* SkeSketch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SkeSketch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B3AD3B001668AC8B0064AF0D /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		B3AD3B021668AC8B0064AF0D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
@@ -35,10 +61,28 @@
 		B3AD3B121668AC8B0064AF0D /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
 		B3AD3B141668AC8B0064AF0D /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default@2x.png"; sourceTree = "<group>"; };
 		B3AD3B161668AC8B0064AF0D /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
-		B3AD3B191668AC8B0064AF0D /* en */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = en; path = en.lproj/MainStoryboard_iPhone.storyboard; sourceTree = "<group>"; };
-		B3AD3B1C1668AC8B0064AF0D /* en */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = en; path = en.lproj/MainStoryboard_iPad.storyboard; sourceTree = "<group>"; };
-		B3AD3B1E1668AC8B0064AF0D /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
-		B3AD3B1F1668AC8B0064AF0D /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		B3AD3B191668AC8B0064AF0D /* MainStoryboard_iPhone.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = MainStoryboard_iPhone.storyboard; path = en.lproj/MainStoryboard_iPhone.storyboard; sourceTree = "<group>"; };
+		B3F1E9561668DB5300BEFFE8 /* IntroViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = IntroViewController.h; path = ../IntroViewController.h; sourceTree = "<group>"; };
+		B3F1E9571668DB5300BEFFE8 /* IntroViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = IntroViewController.m; path = ../IntroViewController.m; sourceTree = "<group>"; };
+		B3F1E95C1669203E00BEFFE8 /* SkeSkeViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SkeSkeViewController.h; sourceTree = "<group>"; };
+		B3F1E95D1669203E00BEFFE8 /* SkeSkeViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SkeSkeViewController.m; sourceTree = "<group>"; };
+		B3F1E95F16694C2200BEFFE8 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		B3F1E96116694C2C00BEFFE8 /* CoreVideo.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreVideo.framework; path = System/Library/Frameworks/CoreVideo.framework; sourceTree = SDKROOT; };
+		B3F1E96316694C3600BEFFE8 /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMedia.framework; path = System/Library/Frameworks/CoreMedia.framework; sourceTree = SDKROOT; };
+		B3F1E96916695BEF00BEFFE8 /* iAd.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = iAd.framework; path = System/Library/Frameworks/iAd.framework; sourceTree = SDKROOT; };
+		B3F1E98016697A2500BEFFE8 /* Icon-72.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-72.png"; sourceTree = "<group>"; };
+		B3F1E98216697A2D00BEFFE8 /* Icon-72@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-72@2x.png"; sourceTree = "<group>"; };
+		B3F1E98416697A7A00BEFFE8 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		B3F1E98616697A7C00BEFFE8 /* Icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon@2x.png"; sourceTree = "<group>"; };
+		B3F1E98816697B5B00BEFFE8 /* iTunesArtwork */ = {isa = PBXFileReference; lastKnownFileType = file; path = iTunesArtwork; sourceTree = "<group>"; };
+		B3F1E98916697B5B00BEFFE8 /* iTunesArtwork@2x */ = {isa = PBXFileReference; lastKnownFileType = file; path = "iTunesArtwork@2x"; sourceTree = "<group>"; };
+		B3F1E98C16697B6900BEFFE8 /* Icon-Small-50@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-Small-50@2x.png"; sourceTree = "<group>"; };
+		B3F1E98D16697B6900BEFFE8 /* Icon-Small.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-Small.png"; sourceTree = "<group>"; };
+		B3F1E99016697BB100BEFFE8 /* Icon-Small-50.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-Small-50.png"; sourceTree = "<group>"; };
+		B3F1E99116697BB100BEFFE8 /* Icon-Small@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-Small@2x.png"; sourceTree = "<group>"; };
+		B3F1E999166CBA3B00BEFFE8 /* ExtraViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ExtraViewController.h; sourceTree = "<group>"; };
+		B3F1E99A166CBA3B00BEFFE8 /* ExtraViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ExtraViewController.m; sourceTree = "<group>"; };
+		B3F1E99F166D010000BEFFE8 /* DessinScaleB.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DessinScaleB.png; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -46,6 +90,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B3F1E96A16695BEF00BEFFE8 /* iAd.framework in Frameworks */,
+				B3F1E96416694C3600BEFFE8 /* CoreMedia.framework in Frameworks */,
+				B3F1E96216694C2C00BEFFE8 /* CoreVideo.framework in Frameworks */,
+				B3F1E96016694C2200BEFFE8 /* AVFoundation.framework in Frameworks */,
 				B3AD3B011668AC8B0064AF0D /* UIKit.framework in Frameworks */,
 				B3AD3B031668AC8B0064AF0D /* Foundation.framework in Frameworks */,
 				B3AD3B051668AC8B0064AF0D /* CoreGraphics.framework in Frameworks */,
@@ -59,6 +107,9 @@
 			isa = PBXGroup;
 			children = (
 				B3AD3B061668AC8B0064AF0D /* SkeSketch */,
+				B3F1E99516697BDC00BEFFE8 /* frameworks */,
+				B3F1E99416697BCA00BEFFE8 /* Icons */,
+				B3F1E99C166CFAA000BEFFE8 /* Resources */,
 				B3AD3AFF1668AC8B0064AF0D /* Frameworks */,
 				B3AD3AFD1668AC8B0064AF0D /* Products */,
 			);
@@ -87,11 +138,15 @@
 			children = (
 				B3AD3B0F1668AC8B0064AF0D /* AppDelegate.h */,
 				B3AD3B101668AC8B0064AF0D /* AppDelegate.m */,
-				B3AD3B181668AC8B0064AF0D /* MainStoryboard_iPhone.storyboard */,
-				B3AD3B1B1668AC8B0064AF0D /* MainStoryboard_iPad.storyboard */,
-				B3AD3B1E1668AC8B0064AF0D /* ViewController.h */,
-				B3AD3B1F1668AC8B0064AF0D /* ViewController.m */,
+				B3F1E9561668DB5300BEFFE8 /* IntroViewController.h */,
+				B3F1E9571668DB5300BEFFE8 /* IntroViewController.m */,
+				B3F1E95C1669203E00BEFFE8 /* SkeSkeViewController.h */,
+				B3F1E95D1669203E00BEFFE8 /* SkeSkeViewController.m */,
+				B3F1E999166CBA3B00BEFFE8 /* ExtraViewController.h */,
+				B3F1E99A166CBA3B00BEFFE8 /* ExtraViewController.m */,
 				B3AD3B071668AC8B0064AF0D /* Supporting Files */,
+				B33879EA166D3D0B000BA69C /* MainStoryboard_iPhone_568h.storyboard */,
+				B3AD3B181668AC8B0064AF0D /* MainStoryboard_iPhone.storyboard */,
 			);
 			path = SkeSketch;
 			sourceTree = "<group>";
@@ -108,6 +163,46 @@
 				B3AD3B161668AC8B0064AF0D /* Default-568h@2x.png */,
 			);
 			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		B3F1E99416697BCA00BEFFE8 /* Icons */ = {
+			isa = PBXGroup;
+			children = (
+				B3F1E98616697A7C00BEFFE8 /* Icon@2x.png */,
+				B3F1E98416697A7A00BEFFE8 /* Icon.png */,
+				B3F1E98216697A2D00BEFFE8 /* Icon-72@2x.png */,
+				B3F1E98016697A2500BEFFE8 /* Icon-72.png */,
+				B3F1E98C16697B6900BEFFE8 /* Icon-Small-50@2x.png */,
+				B3F1E99016697BB100BEFFE8 /* Icon-Small-50.png */,
+				B3F1E99116697BB100BEFFE8 /* Icon-Small@2x.png */,
+				B3F1E98D16697B6900BEFFE8 /* Icon-Small.png */,
+				B3F1E98916697B5B00BEFFE8 /* iTunesArtwork@2x */,
+				B3F1E98816697B5B00BEFFE8 /* iTunesArtwork */,
+			);
+			name = Icons;
+			sourceTree = "<group>";
+		};
+		B3F1E99516697BDC00BEFFE8 /* frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B3F1E96916695BEF00BEFFE8 /* iAd.framework */,
+				B3F1E96316694C3600BEFFE8 /* CoreMedia.framework */,
+				B3F1E96116694C2C00BEFFE8 /* CoreVideo.framework */,
+				B3F1E95F16694C2200BEFFE8 /* AVFoundation.framework */,
+			);
+			name = frameworks;
+			sourceTree = "<group>";
+		};
+		B3F1E99C166CFAA000BEFFE8 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B3261FF016704B7B001E6F19 /* top_icon.png */,
+				B3F1E99F166D010000BEFFE8 /* DessinScaleB.png */,
+				B308C601166D5D7C004EDBC4 /* DessinScaleF.png */,
+				B3261FE916702B97001E6F19 /* RedSheet.png */,
+				B3261FEC16702CBB001E6F19 /* GreenSheet.png */,
+			);
+			name = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -166,7 +261,22 @@
 				B3AD3B151668AC8B0064AF0D /* Default@2x.png in Resources */,
 				B3AD3B171668AC8B0064AF0D /* Default-568h@2x.png in Resources */,
 				B3AD3B1A1668AC8B0064AF0D /* MainStoryboard_iPhone.storyboard in Resources */,
-				B3AD3B1D1668AC8B0064AF0D /* MainStoryboard_iPad.storyboard in Resources */,
+				B3F1E98116697A2500BEFFE8 /* Icon-72.png in Resources */,
+				B3F1E98316697A2D00BEFFE8 /* Icon-72@2x.png in Resources */,
+				B3F1E98516697A7A00BEFFE8 /* Icon.png in Resources */,
+				B3F1E98716697A7C00BEFFE8 /* Icon@2x.png in Resources */,
+				B3F1E98A16697B5B00BEFFE8 /* iTunesArtwork in Resources */,
+				B3F1E98B16697B5B00BEFFE8 /* iTunesArtwork@2x in Resources */,
+				B3F1E98E16697B6900BEFFE8 /* Icon-Small-50@2x.png in Resources */,
+				B3F1E98F16697B6900BEFFE8 /* Icon-Small.png in Resources */,
+				B3F1E99216697BB100BEFFE8 /* Icon-Small-50.png in Resources */,
+				B3F1E99316697BB100BEFFE8 /* Icon-Small@2x.png in Resources */,
+				B3F1E9A0166D010000BEFFE8 /* DessinScaleB.png in Resources */,
+				B33879EB166D3D0B000BA69C /* MainStoryboard_iPhone_568h.storyboard in Resources */,
+				B308C602166D5D7C004EDBC4 /* DessinScaleF.png in Resources */,
+				B3261FEA16702B97001E6F19 /* RedSheet.png in Resources */,
+				B3261FED16702CBB001E6F19 /* GreenSheet.png in Resources */,
+				B3261FF116704B7B001E6F19 /* top_icon.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -179,7 +289,9 @@
 			files = (
 				B3AD3B0D1668AC8B0064AF0D /* main.m in Sources */,
 				B3AD3B111668AC8B0064AF0D /* AppDelegate.m in Sources */,
-				B3AD3B201668AC8B0064AF0D /* ViewController.m in Sources */,
+				B3F1E9581668DB5300BEFFE8 /* IntroViewController.m in Sources */,
+				B3F1E95E1669203E00BEFFE8 /* SkeSkeViewController.m in Sources */,
+				B3F1E99B166CBA3B00BEFFE8 /* ExtraViewController.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -197,17 +309,9 @@
 		B3AD3B181668AC8B0064AF0D /* MainStoryboard_iPhone.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
-				B3AD3B191668AC8B0064AF0D /* en */,
+				B3AD3B191668AC8B0064AF0D /* MainStoryboard_iPhone.storyboard */,
 			);
 			name = MainStoryboard_iPhone.storyboard;
-			sourceTree = "<group>";
-		};
-		B3AD3B1B1668AC8B0064AF0D /* MainStoryboard_iPad.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				B3AD3B1C1668AC8B0064AF0D /* en */,
-			);
-			name = MainStoryboard_iPad.storyboard;
 			sourceTree = "<group>";
 		};
 /* End PBXVariantGroup section */
@@ -222,6 +326,7 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_EMPTY_BODY = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
@@ -237,8 +342,9 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
 				ONLY_ACTIVE_ARCH = YES;
+				PROVISIONING_PROFILE = "";
 				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -251,7 +357,8 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_EMPTY_BODY = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer: Yumenosuke Koukata (Z6K6FRXVCN)";
 				COPY_PHASE_STRIP = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
@@ -259,8 +366,9 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
 				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
+				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "4A690EE6-3100-4489-84D2-1AD10140F0AB";
 				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -272,6 +380,7 @@
 				GCC_PREFIX_HEADER = "SkeSketch/SkeSketch-Prefix.pch";
 				INFOPLIST_FILE = "SkeSketch/SkeSketch-Info.plist";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
 				WRAPPER_EXTENSION = app;
 			};
 			name = Debug;
@@ -283,6 +392,7 @@
 				GCC_PREFIX_HEADER = "SkeSketch/SkeSketch-Prefix.pch";
 				INFOPLIST_FILE = "SkeSketch/SkeSketch-Info.plist";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
 				WRAPPER_EXTENSION = app;
 			};
 			name = Release;
@@ -306,6 +416,7 @@
 				B3AD3B251668AC8B0064AF0D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
